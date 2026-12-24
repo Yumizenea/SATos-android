@@ -3,8 +3,6 @@ android{namespace "br.satos.app"
  compileSdk 35
  defaultConfig{applicationId "br.satos.app"
  minSdk 26
- targetSdk 35
- versionCode 1
- versionName "1.0-teste"}}
-
-dependencies { implementation "androidx.core:core:1.15.0" }
+ targetSdk 34
+ versionCode 10
+ versionName "1.8"}}
